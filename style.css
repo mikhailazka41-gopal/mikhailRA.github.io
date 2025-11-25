@@ -1,0 +1,106 @@
+  body {
+      font-family: 'Poppins', sans-serif;
+      background: #fffefef3;
+      margin: 0;
+      padding: 0;
+    }
+
+    .scroll-nav {
+      background: rgb(218, 208, 208);
+      padding: 20px 0;
+      transition: 0.35s ease;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .scroll-small {
+      padding: 8px 0 !important;
+      background: white;
+      backdrop-filter: blur(6px);
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('foto1.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      padding-top: 100px;
+    }
+
+    header p.lead {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-style: italic;
+      margin-top: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .about-modern {
+      width: 100%;
+      min-height: 100vh;
+      background: linear-gradient(to bottom right, #0d0d0d, #2b2b2b, #494949);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+      color: white;
+    }
+
+    .about-box {
+      max-width: 1100px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      background: rgba(255,255,255,0.05);
+      padding: 40px;
+      border-radius: 25px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 35px rgba(0,0,0,0.5);
+    }
+
+    .about-photo {
+      width: 350px;
+      border-radius: 25px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.6);
+      transition: 0.4s;
+    }
+
+    .about-photo:hover {
+      transform: scale(1.05);
+    }
+
+    .about-title {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .about-sub {
+      text-align: justify;
+      line-height: 1.6;
+      margin-top: 15px;
+    }
+
+    .edu-box {
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(8px);
+      padding: 25px;
+      border-radius: 15px;
+    }
+
+    .social-icons a {
+      font-size: 40px;
+      margin: 0 15px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.15);
+    }
